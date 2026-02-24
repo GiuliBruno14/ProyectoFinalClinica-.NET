@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "nYqwHoSmfEpTUubV2n1HRNXh35Jmbe+t+8xDDSQytq0=",
+  "Source": "ClinicaApi",
+  "BasePath": "_content/ClinicaApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ClinicaApi\\wwwroot",
+      "Source": "ClinicaApi",
+      "ContentRoot": "C:\\Users\\Giulietta\\Desktop\\ClinicaApi\\wwwroot\\",
+      "BasePath": "_content/ClinicaApi",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Giulietta\\Desktop\\ClinicaApi\\wwwroot\\imagenes\\0ad51984-f7b1-4edb-a3cf-9e558f2220fe.jpg",
+      "SourceId": "ClinicaApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Giulietta\\Desktop\\ClinicaApi\\wwwroot\\",
+      "BasePath": "_content/ClinicaApi",
+      "RelativePath": "imagenes/0ad51984-f7b1-4edb-a3cf-9e558f2220fe.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\imagenes\\0ad51984-f7b1-4edb-a3cf-9e558f2220fe.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Giulietta\\Desktop\\ClinicaApi\\wwwroot\\imagenes\\73d651a1-3c25-41f5-a991-8844b0573d03.jpg",
+      "SourceId": "ClinicaApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Giulietta\\Desktop\\ClinicaApi\\wwwroot\\",
+      "BasePath": "_content/ClinicaApi",
+      "RelativePath": "imagenes/73d651a1-3c25-41f5-a991-8844b0573d03.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\imagenes\\73d651a1-3c25-41f5-a991-8844b0573d03.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Giulietta\\Desktop\\ClinicaApi\\wwwroot\\imagenes\\dd4f75de-3c11-4784-876b-13f271b80541.jpg",
+      "SourceId": "ClinicaApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Giulietta\\Desktop\\ClinicaApi\\wwwroot\\",
+      "BasePath": "_content/ClinicaApi",
+      "RelativePath": "imagenes/dd4f75de-3c11-4784-876b-13f271b80541.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\imagenes\\dd4f75de-3c11-4784-876b-13f271b80541.jpg"
+    }
+  ]
+}

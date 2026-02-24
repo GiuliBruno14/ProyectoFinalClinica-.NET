@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Giulietta\\Desktop\\ClinicaApi\\wwwroot\\imagenes\\0ad51984-f7b1-4edb-a3cf-9e558f2220fe.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\0ad51984-f7b1-4edb-a3cf-9e558f2220fe.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Giulietta\\Desktop\\ClinicaApi\\wwwroot\\imagenes\\73d651a1-3c25-41f5-a991-8844b0573d03.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\73d651a1-3c25-41f5-a991-8844b0573d03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Giulietta\\Desktop\\ClinicaApi\\wwwroot\\imagenes\\dd4f75de-3c11-4784-876b-13f271b80541.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\dd4f75de-3c11-4784-876b-13f271b80541.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ClinicaApi.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.ClinicaApi.props",
+      "PackagePath": "build\\ClinicaApi.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.ClinicaApi.props",
+      "PackagePath": "buildMultiTargeting\\ClinicaApi.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.ClinicaApi.props",
+      "PackagePath": "buildTransitive\\ClinicaApi.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
